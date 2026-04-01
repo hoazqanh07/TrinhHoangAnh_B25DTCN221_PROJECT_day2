@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+
+}
+
+.header {
+    height: 52px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #1F2937;
+}
+
+.header .inline {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h2 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 23.9px;
+    line-height: 28px;
+    color: #FFFFFF;
+}
+
+.header a {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18.6px;
+    line-height: 24px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.main .section-one {
+    height: 745.9000244140625px;
+    background-color: aqua;
+    overflow: hidden;
+    position: relative;
+    background-image: url("../IMG/a816367e548d6aab61dcb73cfa8854af38fcac5b.png");
+    background-position: center;
+    background-size: cover;
+
+}
+
+.main .section-one .text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main .text h1 {
+    font-weight: 700;
+    font-weight: Bold;
+    font-size: 50.1px;
+    line-height: 48px;
+    color: #FFFFFF;
+}
+
+.main .text h2 {
+    margin-top: 5px;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 29.4px;
+    line-height: 32px;
+    color: #FFFFFF;
+}
+
+.main .text button {
+
+    width: 194px;
+    height: 44px;
+    background-color: #2563EB;
+    color: white;
+    border-radius: 8px;
+    border: 0;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 19.8px;
+    line-height: 28px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.main .section-two {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-two h2 {
+    margin-top: 40px;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 35.3px;
+    line-height: 36px;
+    color: #000000;
+}
+
+.main .section-two .container {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.main .section-two .box {
+    width: 394px;
+    height: 380px;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+.section-two .box .left {
+    width: 85%;
+    text-align: left;
+    margin-top: 20px;
+
+}
+
+.section-two .left h5 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 23.9px;
+    line-height: 28px;
+    color: #000000;
+}
+
+.section-two .left p {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18.6px;
+    line-height: 24px;
+    color: #4B5563;
+    margin-top: 10px;
+}
+
+.section-two .left button {
+    width: 108.81999969482422px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: #2563EB;
+    font-weight: 400;
+    font-size: 18.6px;
+    line-height: 24px;
+    color: #FFFFFF;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.main .section-two img {
+    width: 85%;
+    height: 192px;
+
+}
+
+.footer {
+    height: 325px;
+    background-color: #1F2937;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.footer .container {
+    width: 90%;
+    height: 50%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    border-bottom: 1px solid#9CA3AF;
+    margin-bottom: 40px;
+}
+
+.footer .box h3 {
+    font-weight: 700;
+    font-style: bold;
+    font-size: 23.9px;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.footer .box p {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18.6px;
+    line-height: 24pxs;
+    color: #9CA3AF;
+}
+
+.footer .box a {
+    text-decoration: none;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18.6px;
+    line-height: 24pxs;
+    color: #9CA3AF;
+    margin-right: 10px;
+
+}
+
+.footer p {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18.6px;
+    line-height: 24pxs;
+    color: #9CA3AF;
+}

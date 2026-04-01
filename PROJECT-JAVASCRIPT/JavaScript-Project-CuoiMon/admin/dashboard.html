@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Quản Lý</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/dashboard.css">
+</head>
+
+<body>
+    <div class="admin-container">
+        <nav class="sidebar">
+            <h2 class="sidebar-title">Admin Dashboard</h2>
+            <ul class="sidebar-menu">
+                <li><a href="#" onclick="showSection('lich')">Quản lý lịch</a></li>
+                <li class="active"><a href="#" onclick="showSection('dichvu')">Quản lý dịch vụ</a></li>
+                <li><a href="../auth/homepage.html">Trang chủ</a></li>
+                <li><a href="#" class="logout-btn" onclick="logout()">Đăng xuất</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <div class="header-main">
+                <h1 class="page-title">Quản lý Dịch vụ</h1>
+                <button id="openBtn" onclick="openModal()">Thêm dịch vụ mới</button>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tên dịch vụ</th>
+                            <th>Mô tả</th>
+                            <th>Hình ảnh</th>
+                            <th style="width: 150px;">Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody id="serviceTableBody">
+                        <tr>
+                            <td>Gym Cơ Bản</td>
+                            <td>Gói tập dành cho người mới bắt đầu</td>
+                            <td><img src="../IMG/d405a43c2e91df2b44cac686ac97525ce247c5b6.jpg" class="service-img"
+                                    alt="Gym"></td>
+                            <td>
+                                <button class="btn-edit" onclick="editService(1)">Sửa</button>
+                                <button class="btn-delete" onclick="deleteService(1)">Xóa</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/dashboard.js"></script>
+</body>
+
+</html>

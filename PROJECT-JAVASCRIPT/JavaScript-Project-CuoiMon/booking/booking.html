@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gym Booking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/booking.css">
+</head>
+
+<body>
+
+    <nav>
+        <h3>GYM MANAGEMENT</h3>
+        <div>
+            <a href="../auth/homepage.html">Trang chủ</a>
+            <a href="#">Lịch tập</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <div class="header">
+            <h2>Quản lý lịch tập</h2>
+            <button id="openBtn">Đặt lịch mới</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Lớp học</th>
+                    <th>Ngày tập</th>
+                    <th>Khung giờ</th>
+                    <th>Họ Tên</th>
+                    <th>Email</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody id="list"></tbody>
+        </table>
+
+        <div id="pagination"></div>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="box">
+            <h3>Đặt lịch</h3>
+
+            <select id="classInput">
+                <option value="">Chọn lớp</option>
+                <option>Gym</option>
+                <option>Yoga</option>
+                <option>Zumba</option>
+            </select>
+
+            <input type="date" id="dateInput">
+            <select id="timeSlot">
+                <option value="">Chọn khung giờ</option>
+                <option value="05:00-07:00">05:00 - 07:00</option>
+                <option value="07:00-09:00">07:00 - 09:00</option>
+                <option value="09:00-11:00">09:00 - 11:00</option>
+                <option value="17:00-19:00">17:00 - 19:00</option>
+                <option value="19:00-21:00">19:00 - 21:00</option>
+            </select>
+            <input type="text" id="nameInput" placeholder="Tên">
+            <input type="email" id="emailInput" placeholder="Email">
+
+            <p id="error"></p>
+
+            <button id="saveBtn">Lưu</button>
+            <button id="closeBtn">Hủy</button>
+        </div>
+    </div>
+
+    <div id="confirmBox" class="confirm">
+        <div class="confirm-content">
+            <p id="confirmText"></p>
+            <button id="yesBtn">OK</button>
+            <button id="noBtn">Hủy</button>
+        </div>
+    </div>
+    
+    <script src="../js/booking.js"></script>
+</body>
+
+</html>
